@@ -1,0 +1,11 @@
+import { Component } from '@angular/core';
+
+import { ButtonsComponent } from '../shared/buttons/buttons.component';
+@Component({
+  selector: 'app-header',
+  standalone: true,
+  imports: [ButtonsComponent],
+  templateUrl: './header.component.html',
+  styleUrl: './header.component.css',
+})
+export class HeaderComponent {}
